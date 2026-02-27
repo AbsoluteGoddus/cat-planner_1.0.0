@@ -1,0 +1,11 @@
+{
+    "Lua.diagnostics.globals": [
+        "controls",
+        "script",
+        "storage",
+        "remote",
+        "defines",
+        "game",
+        "prototypes"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Factorio Mod",
+			"type": "shell",
+			"command": "powershell.exe -ExecutionPolicy Bypass -File \"${workspaceFolder}\\run.ps1\"",
+			"problemMatcher": [],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			}
+		}
+	]
+}
